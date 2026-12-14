@@ -441,7 +441,7 @@ a.card{color:inherit}
 <script>
 (function(){
  /* Número de WhatsApp: solo dígitos con código de país, por ejemplo 593991234567 */
- var WHATSAPP='';
+ var WHATSAPP='593984830141';
  var DEF='Hola, quiero información sobre EcuaConsulta Digital.';
  var url=function(m){return 'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(m);};
  if(WHATSAPP){document.querySelectorAll('.js-wa').forEach(function(a){a.href=url(a.dataset.msg||DEF);a.target='_blank';a.rel='noopener';});document.getElementById('waText').textContent='+'+WHATSAPP;}
